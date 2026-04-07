@@ -1,0 +1,19 @@
+{
+  "name": "skribbl",
+  "version": "1.0.0",
+  "description": "Multiplayer drawing & guessing game on Cloudflare Workers",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260403.1",
+    "typescript": "^6.0.2",
+    "wrangler": "^4.80.0"
+  }
+}
